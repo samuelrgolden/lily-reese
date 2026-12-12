@@ -10,6 +10,17 @@
    prints it. It stops the cards jumping around while the photos load. */
 export const ARTICLES = [
   {
+    title: "The Last Reporter in Town",
+    pub: "Eugene Weekly",
+    date: "Dec 10, 2026",
+    tags: ["Community", "Oregon"],
+    description:
+      "After two independent Lane County outlets closed within weeks of each other, a look at how small Oregon newspapers are coping with shrinking ad income, staffing shortages and rising costs, and how donations and nonprofit conversions are keeping some alive.",
+    href: "https://eugeneweekly.com/2026/12/10/the-last-reporter-in-town/",
+    img: "/work/last-reporter-in-town.webp",
+    size: [1200, 779],
+  },
+  {
     title: "Master’s Alum Finds Meaning in Community Impact Work",
     pub: "SOJC",
     date: "Nov 17, 2026",
