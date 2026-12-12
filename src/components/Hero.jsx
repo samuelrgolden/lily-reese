@@ -20,12 +20,12 @@ const BEATS = [
 ];
 
 const DISPATCH = {
-  title: "Master’s Alum Finds Meaning in Community Impact Work",
-  pub: "SOJC",
-  date: "November 17, 2026",
-  tag: "Profiles",
-  img: "/work/symone-sparrow.webp",
-  href: "https://journalism.uoregon.edu/news/symone-sparrow-community-impact-work",
+  title: "The Last Reporter in Town",
+  pub: "Eugene Weekly",
+  date: "December 10, 2026",
+  tag: "Community",
+  img: "/work/last-reporter-in-town.webp",
+  href: "https://eugeneweekly.com/2026/12/10/the-last-reporter-in-town/",
 };
 
 function ArrowUpRight({ className = "" }) {
