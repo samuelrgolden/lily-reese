@@ -14,7 +14,7 @@ if (!gsap.parseEase("sterling")) {
    all four sections on it; these are additions, not a replacement. */
 const LINKS = [
   { label: "About", to: "/about" },
-  /* "Selected Work" is the five-story section on the front page; All Work (the
+  /* "Selected Work" is the six-story section on the front page; All Work (the
      full searchable list) sits beneath it as a sub-link. */
   { label: "Selected Work", to: "/#work", children: [{ label: "All Work", to: "/work" }] },
   { label: "Experience", to: "/experience" },

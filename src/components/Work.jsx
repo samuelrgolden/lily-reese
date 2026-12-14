@@ -97,12 +97,12 @@ export default function Work() {
             </CutReveal>
           </h2>
           <Reveal as="p" delay={170} className="serif mt-4 max-w-md text-sm text-[hsl(var(--ink-soft))] md:mt-5 md:text-lg">
-            Five stories Lily chose to lead with — from the Eugene Weekly and Ascend to Ethos Magazine and
+            Six stories Lily chose to lead with — from the Eugene Weekly and Ascend to Ethos Magazine and
             the SOJC.
           </Reveal>
         </div>
 
-        {/* Five cards don't need filtering; the All Work page is where the
+        {/* Six cards don't need filtering; the All Work page is where the
             full file gets sorted by masthead. */}
         <div className="mt-10">
           {/* Route through to the full file. The collage below is a wall you

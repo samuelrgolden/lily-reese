@@ -4,7 +4,7 @@
    long would have drifted the first time a piece was added.
 
    This order is the All Work page's order; newest pieces go at the top. The
-   home collage picks its own five from SELECTED at the bottom of the file.
+   home collage picks its own six from SELECTED at the bottom of the file.
 
    `size` is the image's [width, height] in pixels — the compression script
    prints it. It stops the cards jumping around while the photos load. */
@@ -545,10 +545,11 @@ export const ARTICLES = [
   },
 ];
 
-/* The home collage is Lily's own pick of five, in the order she chose them;
+/* The home collage is Lily's own pick of six, in the order she chose them;
    the All Work page is the complete file. Listed by href so the choice lives in
    one place and can't drift from the entries themselves. */
 const SELECTED = [
+  "https://eugeneweekly.com/2026/12/10/the-last-reporter-in-town/",
   "https://news.uoregon.edu/audio-magazine-class-gives-voice-oakridge-residents",
   "https://eugeneweekly.com/2026/08/27/more-than-skin-deep/",
   "https://issuu.com/ascenduomagazine/docs/ascend_issue_2/66",
